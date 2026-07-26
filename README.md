@@ -18,8 +18,4 @@ Full Stack Software Engineer building production SaaS platforms end to end, from
 
 ### GitHub stats
 
-![Humza's GitHub stats](https://github-readme-stats.vercel.app/api?username=Hum2a&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hum2a&layout=compact&theme=tokyonight&hide_border=true)
-
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Hum2a&theme=tokyonight&hide_border=true)
